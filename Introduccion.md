@@ -12,7 +12,8 @@ int varEjemplo;
 ```C
 int sumEnteros(int a, int b);
 ```
-* Objetos: Igual que las variables.
+* Objetos (implementacion): Igual que las variables.
+* Clases (definicion): Igual que las funciones.
 
 ### Reglas:
 
