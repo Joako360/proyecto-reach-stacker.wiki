@@ -13,7 +13,7 @@ int varEjemplo;
 int sumEnteros(int a, int b);
 ```
 * Clases (definicion): Igual que las funciones.
-```C
+```C++
 class Ejemplo{
   /*Metodos y Atributos
   */
