@@ -24,4 +24,4 @@ int variableReconstruida = (int) ((parteAlta << 8) | parteBaja);
 #define INT_A_DBYTE(data0, data1, valor) data0 = (unsigned char) 0x00FF & valor; data1 = (unsigned char) 0x00FF & (valor >> 8); // Macro para separar un entero en dos bytes
 #define DBYTE_A_INT(data0, data1, rearmado) rearmado = (unsigned short) (data1 << 8 | data0); // Macro para unir dos bytes en un entero
 ```
-[https://entredesarrolladores.com/3248/c%C3%B3mo-dividir-un-int-en-dos-bytes-en-c](Referencia)
+[Referencia](https://entredesarrolladores.com/3248/c%C3%B3mo-dividir-un-int-en-dos-bytes-en-c)
