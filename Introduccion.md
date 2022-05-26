@@ -10,7 +10,7 @@ int varEjemplo;
 ```
 * Funciones: Comienzan con mayuscula. Si es una frase, cada palabra comienza con mayuscula, todo junto sin guiones bajos.
 ```C
-int sumEnteros(int a, int b);
+int SumEnteros(int a, int b);
 ```
 * Clases (definicion): Igual que las funciones.
 ```C++
